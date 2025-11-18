@@ -41,4 +41,7 @@
 
 #    define RGB_MATRIX_KEYPRESSES
 #    define RGB_MATRIX_FRAMEBUFFER_EFFECTS
+
+/* Extend Backlight Timeout */
+#    define CONNECTED_BACKLIGHT_DISABLE_TIMEOUT 3600  // 3600 seconds = 1 hour
 #endif

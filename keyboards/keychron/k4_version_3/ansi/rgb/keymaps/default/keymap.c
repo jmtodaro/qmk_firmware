@@ -69,3 +69,18 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     }
     return true;
 }
+
+bool rgb_matrix_indicators_advanced_user(uint8_t led_min, uint8_t led_max) {
+
+    //INDICATORS
+    led_t led_state = host_keyboard_led_state();
+    if (led_state.caps_lock) {
+        rgb_matrix_set_color(55, 255, 34, 0);
+    }
+
+    if (led_state.num_lock) {
+        rgb_matrix_set_color(33, 119, 0, 255);
+    }
+
+    return false;
+}
