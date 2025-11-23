@@ -2,7 +2,7 @@
 *Relevent files located in [keyboards/keychron/k4_version_3/ansi/rgb/keymaps/default](keyboards/keychron/k4_version_3/ansi/rgb/keymaps/default)*
 
 ![my setup](jmt/mysetup.jpg)  
-*My custom keycap arrangement (Nov 2025)*
+*My custom keycap arrangement (Nov 17th 2025)*
 
 Living in the future, baby!
 
@@ -13,41 +13,30 @@ Living in the future, baby!
 * Stock Keychron PBT Keycaps (Cherry) x 6
 * Womier Jelly Keycaps (Cherry) x 15
 * Womier Grey2 PBT Keycaps (Cherry) x 43
-* HK Gaming Rubber Keycaps (Skydiver) (OEM) x 22
+* Ranked Rubber Keycaps (Skydiver) (OEM) x 22
 * Function keys from an ancient Pictek gaming keyboard (Cherry) x 12
 * "Evil Eye" Artisan Keycap (SA) x 1
 * 3d Printed Keycap x 1 ([Minimalist cherry mx keycap by Amplivibe](https://www.thingiverse.com/thing:2766779))
 
-## My Custom Backlight Layouts
+## Custom Backlight Showcase
 
 *Located in [keyboards/keychron/k4_version_3/ansi/rgb/keymaps/default/effects](keyboards/keychron/k4_version_3/ansi/rgb/keymaps/default/effects)*
 
-![haxor](jmt/haxor.gif)  
-haxor
+Brightness and speed are adjustable using the built-in hotkeys btw! (fn + w/s and fn + t/g)
 
-![miami_sunset](jmt/miami_sunset.gif)  
-miami_sunset
+![plain_jane_gamer](jmt/plain_jane_gamer.gif)  
+plain_jane_gamer
 
 ![miami_sunset_full](jmt/miami_sunset_full.gif)  
 miami_sunset_full
 
-![miami](jmt/miami.gif)  
-miami
-
-![miami_gamer](jmt/miami_gamer.gif)  
-miami_gamer
+![haxor](jmt/haxor.gif)  
+haxor
 
 ![lcars_style](jmt/lcars_style.gif)  
 lcars_style
 
-![leet_hax](jmt/leet_hax.gif)  
-leet_hax
-
-![plain_jane](jmt/plain_jane.gif)  
-plain_jane
-
-![plain_jane_gamer](jmt/plain_jane_gamer.gif)  
-plain_jane_gamer
+*The rest of the previews can be found [here](jmt)*
 
 ## QMK Installation and Usage Refresher Notes  
 *These are just reminder notes for my future self. You might find them useful too, who knows?*
